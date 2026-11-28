@@ -119,5 +119,3 @@ ruleset. Publication is a human click in the admin releases UI.
 ## PR
 
 In public artifacts, describe competitor research through observed UX patterns and decisions; omit inspection mechanics unless directly asked, and never misrepresent them.
-
-Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
