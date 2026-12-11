@@ -19,9 +19,10 @@ Automate releasing all components of the screenpipe monorepo.
 > **MCP has no commit-prefix trigger** — unlike the app, `release-mcp.yml` fires
 > only on an `mcp-v*` tag or `workflow_dispatch`, and it refuses to run when
 > `package.json`'s version is already on npm (npm cannot overwrite a published
-> version, so the run would publish nothing). Follow
-> `packages/screenpipe-mcp/RELEASE.md` — it has the exact commands and the
-> post-publish checks.
+> version, so the run would publish nothing). Use `.github/workflows/release-mcp.yml`
+> for the release steps and artifact checks. Afterward, verify the npm version,
+> MCP Registry step (which can fail without failing the workflow), and GitHub
+> release with its `.mcpb` asset.
 
 ## When to Release What
 
